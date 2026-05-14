@@ -4,24 +4,24 @@ import { FaQuoteLeft } from 'react-icons/fa';
 import { motion } from 'framer-motion';
 
 const testimonials = [
-  {
-    name: 'Mr. Rajan Mehta',
-    role: 'Front Office Manager, Taj Hotels',
-    avatar: '👨‍💼',
-    quote: "Aryan's dedication to guest service is truly exceptional. He handled high-pressure situations with remarkable grace — always anticipating needs before they were spoken. A rare talent in hospitality."
-  },
-  {
-    name: 'Ms. Priya Nair',
-    role: 'Guest Relations Director, JW Marriott',
-    avatar: '👩‍💼',
-    quote: "One of the most promising hospitality professionals I've mentored. His warmth, precision, and genuine passion for people set him apart from every other trainee I've worked with."
-  },
-  {
-    name: 'Mr. Amit Sharma',
-    role: 'Training Manager, Hyatt Regency Pune',
-    avatar: '🧑‍💼',
-    quote: "Aryan's ability to lead by example and inspire his teammates is extraordinary for someone so early in their career. I have no doubt he will rise to be a hospitality leader."
-  },
+  // {
+  //   name: 'Mr. Rajan Mehta',
+  //   role: 'Front Office Manager, Taj Hotels',
+  //   avatar: '👨‍💼',
+  //   quote: "Aryan's dedication to guest service is truly exceptional. He handled high-pressure situations with remarkable grace — always anticipating needs before they were spoken. A rare talent in hospitality."
+  // },
+  // {
+  //   name: 'Ms. Priya Nair',
+  //   role: 'Guest Relations Director, JW Marriott',
+  //   avatar: '👩‍💼',
+  //   quote: "One of the most promising hospitality professionals I've mentored. His warmth, precision, and genuine passion for people set him apart from every other trainee I've worked with."
+  // },
+  // {
+  //   name: 'Mr. Amit Sharma',
+  //   role: 'Training Manager, Hyatt Regency Pune',
+  //   avatar: '🧑‍💼',
+  //   quote: "Aryan's ability to lead by example and inspire his teammates is extraordinary for someone so early in their career. I have no doubt he will rise to be a hospitality leader."
+  // },
 ];
 
 const Testimonials = () => {
