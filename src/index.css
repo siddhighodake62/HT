@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Poppins:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* ── Luxury Black & Gold Palette ── */
+  --color-luxury: #0F0F0F;
+  --color-luxury-card: #1A1A1A;
+  --color-luxury-border: #2A2A2A;
+  --color-gold: #D4AF37;
+  --color-gold-light: #e8c84a;
+  --color-gold-dark: #CBA135;
+  --color-cream: #F8F4EC;
+  --color-cream-dark: #e8e0d0;
+
+  /* ── Typography ── */
+  --font-serif: 'Playfair Display', serif;
+  --font-sans:  'Poppins', sans-serif;
+}
+
+@custom-variant dark (&:is(.dark *));
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--font-sans);
+    background-color: #0F0F0F;
+    color: #F8F4EC;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4 { font-family: var(--font-serif); }
+}
+
+@layer utilities {
+  /* Glassmorphism */
+  .glass {
+    background: rgba(255,255,255,0.04);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(212,175,55,0.15);
+  }
+  .glass-card {
+    background: rgba(26,26,26,0.85);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(212,175,55,0.20);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+  }
+
+  /* Gold glow effects */
+  .gold-glow {
+    box-shadow: 0 0 20px rgba(212,175,55,0.35), 0 0 40px rgba(212,175,55,0.1);
+  }
+  .gold-glow-sm {
+    box-shadow: 0 0 12px rgba(212,175,55,0.25);
+  }
+  .gold-glow-hover:hover {
+    box-shadow: 0 0 30px rgba(212,175,55,0.5), 0 0 60px rgba(212,175,55,0.15);
+  }
+
+  /* Section divider line */
+  .gold-line { height: 1px; background: linear-gradient(90deg, transparent, #D4AF37, transparent); }
+
+  /* Luxury gradient text */
+  .text-gold-gradient {
+    background: linear-gradient(135deg, #D4AF37 0%, #e8c84a 50%, #CBA135 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #0F0F0F; }
+::-webkit-scrollbar-thumb { background: #D4AF37; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #e8c84a; }
+
+/* Selection */
+::selection { background: rgba(212,175,55,0.3); color: #F8F4EC; }
