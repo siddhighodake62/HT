@@ -24,8 +24,8 @@ const Footer = () => {
           {/* Brand */}
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 border border-gold/40 flex items-center justify-center text-gold font-serif font-bold text-sm">AS</div>
-              <span className="font-serif text-xl font-bold text-cream">ARYAN SHARMA</span>
+              <div className="w-10 h-10 border border-gold/40 flex items-center justify-center text-gold font-serif font-bold text-sm">AG</div>
+              <span className="font-serif text-xl font-bold text-cream">Aditya Ghodke</span>
             </div>
             <p className="text-cream/40 text-xs leading-loose max-w-xs">
               Hotel Management Student passionate about creating exceptional luxury guest experiences.
@@ -58,7 +58,7 @@ const Footer = () => {
                 >{s.icon}</a>
               ))}
             </div>
-            <p className="text-cream/30 text-xs">aryan.sharma@gmail.com</p>
+            <p className="text-cream/30 text-xs">adityaghodeke@gmail.com</p>
           </div>
         </div>
 
@@ -66,13 +66,13 @@ const Footer = () => {
         <div className="gold-line opacity-20 mb-8" />
         <div className="flex flex-col sm:flex-row justify-between items-center gap-3 text-center">
           <p className="text-cream/30 text-xs tracking-wider">
-            &copy; {new Date().getFullYear()} Aryan Sharma. All Rights Reserved.
+            &copy; {new Date().getFullYear()} Aditya Ghodke. All Rights Reserved.
           </p>
           <p className="text-cream/20 text-xs tracking-widest italic">
             Designed with passion for hospitality ✦
           </p>
         </div>
-      </div>
+      </div> 
 
       {/* Scroll to top */}
       <AnimatePresence>

@@ -39,13 +39,13 @@ const AboutMe = () => {
             <div className="relative aspect-[4/5] overflow-hidden">
               <img
                 src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=1974&auto=format&fit=crop"
-                alt="Aryan Sharma"
+                alt="Aditya Ghodke"
                 className="w-full h-full object-cover grayscale-[20%] hover:grayscale-0 transition-all duration-700"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-luxury/80 via-luxury/10 to-transparent" />
               {/* Name tag */}
               <div className="absolute bottom-6 left-6 right-6 glass py-3 px-4">
-                <p className="text-gold font-serif font-bold">Aryan Sharma</p>
+                <p className="text-gold font-serif font-bold">Aditya Ghodke</p>
                 <p className="text-cream/60 text-xs tracking-widest uppercase">Hotel Management Student</p>
               </div>
             </div>

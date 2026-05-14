@@ -4,26 +4,26 @@ import { FaGraduationCap, FaCertificate } from 'react-icons/fa';
 const Education = () => {
   const timeline = [
     {
-      year: '2021 – 2024',
+      year: '2025 – 2029',
       degree: 'B.Sc. in Hotel Management',
-      institution: 'Institute of Hotel Management (IHM), Mumbai',
-      desc: '3-year flagship program covering all hotel verticals. CGPA: 8.4/10. Department Rank 1.'
+      institution: 'Maharashtra State Institute of Hotel Management and Catering Technology, Pune',
+      // desc: '3-year flagship program covering all hotel verticals. CGPA: 8.4/10. Department Rank 1.'
     },
     {
-      year: '2019 – 2021',
+      year: '2013 – 2025',
       degree: 'Higher Secondary Certificate',
-      institution: 'Delhi Public School, Mumbai',
-      desc: 'Commerce stream. 87% aggregate. School Cultural Secretary.'
+      institution: 'Maharashtra state board, pune',
+      // desc: 'Commerce stream. 87% aggregate. School Cultural Secretary.'
     },
   ];
 
   const certs = [
-    { title: 'Certified Hospitality Supervisor',   org: 'AHLEI',            icon: '🏅' },
-    { title: 'Revenue Management Professional',    org: 'Cornell University', icon: '📊' },
-    { title: 'Food Safety & Hygiene Manager',      org: 'FSSAI',             icon: '🍽️' },
-    { title: 'Opera PMS Certification',            org: 'Oracle Hospitality', icon: '💻' },
-    { title: 'Luxury Brand Management',            org: 'eCornell',           icon: '⭐' },
-    { title: 'Barista & Coffee Excellence',        org: 'Lavazza Academy',    icon: '☕' },
+    // { title: 'Certified Hospitality Supervisor',   org: 'AHLEI',            icon: '🏅' },
+    // { title: 'Revenue Management Professional',    org: 'Cornell University', icon: '📊' },
+    // { title: 'Food Safety & Hygiene Manager',      org: 'FSSAI',             icon: '🍽️' },
+    // { title: 'Opera PMS Certification',            org: 'Oracle Hospitality', icon: '💻' },
+    // { title: 'Luxury Brand Management',            org: 'eCornell',           icon: '⭐' },
+    // { title: 'Barista & Coffee Excellence',        org: 'Lavazza Academy',    icon: '☕' },
   ];
 
   return (

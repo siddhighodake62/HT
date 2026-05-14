@@ -44,7 +44,7 @@ const Hero = () => (
           transition={{ delay: 0.5, duration: 0.8 }}
           className="text-6xl md:text-8xl lg:text-9xl font-serif font-bold text-cream mb-4 leading-none tracking-tight"
         >
-          Aryan <span className="text-gold-gradient">Sharma</span>
+          Aditya <span className="text-gold-gradient">Ghodke</span>
         </motion.h1>
 
         {/* Divider */}
